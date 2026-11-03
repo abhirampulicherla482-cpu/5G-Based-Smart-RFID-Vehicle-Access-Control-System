@@ -29,7 +29,7 @@ This system controls vehicle entry using RFID authentication. When a vehicle's R
 5. Access is granted or denied, and the event is logged and displayed.
 
 ## Demo
-Video: [ADD-YOUR-VIDEO-LINK-HERE](https://drive.google.com/file/d/1L19xfv1oPb1OnSActbUHB97B5ZLUgNhS/view?usp=drivesdk)
+Video: [Watch the demo video](https://drive.google.com/file/d/1L19xfv1oPb1OnSActbUHB97B5ZLUgNhS/view?usp=drivesdk)
 
 Project report: [Project Report (PDF)](5G-BASED%20SMART%20RFID%20VEHICLE%20ACCESS%20CONTROL%20SYSTEM.pdf)
 
