@@ -31,7 +31,7 @@ This system controls vehicle entry using RFID authentication. When a vehicle's R
 ## Demo
 Video: ADD-YOUR-VIDEO-LINK-HERE
 
-Project report: see project_report.pdf
+Project report: [Project Report (PDF)](5G-BASED%20SMART%20RFID%20VEHICLE%20ACCESS%20CONTROL%20SYSTEM.pdf)
 
 ## Author
 Pulicherla Abhiram
